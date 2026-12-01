@@ -11,6 +11,13 @@ sys.dont_write_bytecode = True
 from validate_submission import BKT_ARTIFACT_FILES, validate_folder
 
 
+GOOD_README = "\n".join(
+    ["# San pham X", "## 1. Giới thiệu sản phẩm", "## 2. Phạm vi MVP", "## 3. Kiến trúc & công nghệ",
+     "## 4. Cài đặt & cách sử dụng", "## 5. Hướng phát triển Tuần 11–15", "## 6. Nhóm & tuân thủ"]
+    + ["Noi dung mo ta chi tiet cho muc tren, du dai de qua kiem tra do dai."] * 14
+)
+
+
 class ValidateSubmissionTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -30,7 +37,8 @@ class ValidateSubmissionTests(unittest.TestCase):
                 "submitted_at": "2026-11-02",
             }), encoding="utf-8"
         )
-        (folder / "README.md").write_text("Bai lam mau de kiem thu.\n", encoding="utf-8")
+        (folder / "README.md").write_text(
+            "Bai lam mau de kiem thu.\n" if bkt else GOOD_README, encoding="utf-8")
         if bkt:
             (folder / "source-ref.json").write_text(
                 json.dumps({
@@ -51,6 +59,9 @@ class ValidateSubmissionTests(unittest.TestCase):
     def test_existing_cs_passes_without_bkt_files(self):
         self.assertEqual(validate_folder(self.make_submission("may_day", bkt=False)), [])
 
+    def test_cs9_quan_ly_thiet_bi_y_te_passes(self):
+        self.assertEqual(validate_folder(self.make_submission("quan_ly_thiet_bi_y_te", bkt=False)), [])
+
     def test_complete_ruleengine_bkt_passes(self):
         self.assertEqual(validate_folder(self.make_submission()), [])
 
@@ -63,6 +74,22 @@ class ValidateSubmissionTests(unittest.TestCase):
             file.unlink()
         (folder / "artifacts").rmdir()
         self.assertTrue(any("artifacts/" in error for error in validate_folder(folder)))
+
+    def test_source_ref_template_placeholder_fails(self):
+        folder = self.make_submission()
+        path = folder / "source-ref.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["ci_run_url"] = "REPLACE_VOI_CI_RUN_URL"
+        path.write_text(json.dumps(data), encoding="utf-8")
+        self.assertTrue(any("ci_run_url" in e and "giá trị mẫu" in e for e in validate_folder(folder)))
+
+    def test_submission_bkt_template_id_fails(self):
+        folder = self.make_submission()
+        path = folder / "submission.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["case_study_id"] = "REPLACE_VOI_MA_BKT"
+        path.write_text(json.dumps(data), encoding="utf-8")
+        self.assertTrue(any("case_study_id" in e for e in validate_folder(folder)))
 
     def test_missing_source_ref_fails(self):
         folder = self.make_submission()
@@ -96,6 +123,23 @@ class ValidateSubmissionTests(unittest.TestCase):
         (folder / "artifacts" / "AI_USE.md").write_bytes(b"")
         self.assertTrue(any("artifacts/AI_USE.md" in error and "rỗng" in error
                             for error in validate_folder(folder)))
+
+    def test_cs_readme_missing_sections_fails(self):
+        folder = self.make_submission("may_day", bkt=False)
+        (folder / "README.md").write_text("Bai lam mau.\n" * 100, encoding="utf-8")
+        errors = validate_folder(folder)
+        self.assertTrue(any("thiếu mục bắt buộc" in e for e in errors))
+
+    def test_cs_readme_template_marker_fails(self):
+        folder = self.make_submission("may_day", bkt=False)
+        path = folder / "README.md"
+        path.write_text(GOOD_README + "\n(điền tên case study)\n", encoding="utf-8")
+        self.assertTrue(any("nội dung mẫu" in e for e in validate_folder(folder)))
+
+    def test_cs_readme_too_short_fails(self):
+        folder = self.make_submission("may_day", bkt=False)
+        (folder / "README.md").write_text("# a\n", encoding="utf-8")
+        self.assertTrue(any("quá ngắn" in e for e in validate_folder(folder)))
 
     def test_invalid_slug_fails(self):
         self.assertTrue(any("case_study_slug" in error and "không hợp lệ" in error
