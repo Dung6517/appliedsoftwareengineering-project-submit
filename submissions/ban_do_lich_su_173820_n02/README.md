@@ -1,15 +1,48 @@
-# CS-7: Website Bản đồ Lịch sử Việt Nam — 173820_n02
+<Tên sản phẩm> — <case_study_slug>_<ma_nhom>
+(điền) Một câu mô tả sản phẩm giải quyết vấn đề gì cho ai.
 
-- **Case study:** CS-7 — website bản đồ tương tác kết hợp dòng thời gian, tra cứu sự kiện, nhân vật, địa danh lịch sử Việt Nam (đề nhóm đề xuất)
-- **Nhóm:** 173820_n02 (lớp 173820, nhóm N02)
-- **Trạng thái:** Báo cáo quá trình tuần 6 — bối cảnh, tác nhân, yêu cầu chức năng, NFR theo ISO/IEC 25010 (có chỉ số định lượng), phân rã chức năng, DFD mức 0–1, Use Case + Activity, RTM, dàn ý SRS (IEEE 830)
+1. Giới thiệu sản phẩm
+Bài toán / người dùng đích: (điền)
+Tính năng chính của MVP (3–5):
+(điền)
+Demo: (link video hoặc GIF) · Ảnh chụp: report/screenshot-01.png
+2. Phạm vi MVP
+Trạng thái	Nội dung
+✅ Đã làm	(điền)
+🚧 Đang làm	(điền)
+⬜ Chưa làm	(điền)
+🚫 Ngoài phạm vi	(điền)
+3. Kiến trúc & công nghệ
+(điền sơ đồ C4 Context/Container — ảnh hoặc Mermaid)
 
-## Cấu trúc thư mục
+Ngôn ngữ/framework + phiên bản: (điền)
+Cấu trúc thư mục src/: (điền)
+4. Cài đặt & cách sử dụng
+Yêu cầu môi trường: (điền)
 
-- `report/BaoCao_Tuan6.docx` — báo cáo quá trình tuần 6
-- `slides/Slide_Tuan6.pptx` — slide thuyết trình tuần 6
-- `src/` — mã nguồn (bổ sung khi bắt đầu xây dựng)
+# các lệnh copy-paste được: cài đặt, chạy, chạy test
+Dữ liệu/tài khoản mẫu (synthetic): (điền)
 
-## Cách chạy lại
+Kịch bản sử dụng (≥ 3):
 
-Chưa có mã nguồn. Bổ sung các bước cài đặt, chạy website và nạp dữ liệu lịch sử mẫu khi có bản demo.
+(điền) bước 1 → bước 2 → kết quả mong đợi
+(điền)
+(điền)
+5. Hướng phát triển Tuần 11–15
+Tuần	Mục tiêu	Đầu việc chính	Phụ trách (MSSV)	Tiêu chí hoàn thành	Trạng thái
+11 (từ 18/11)	Chốt MVP & CI	(điền)	(điền)	(điền)	⬜
+12	Kiểm thử & tích hợp	(điền)	(điền)	(điền)	⬜
+13	Bảo mật, hiệu năng & AI	(điền)	(điền)	(điền)	⬜
+14	Review chéo & code freeze	(điền)	(điền)	(điền)	⬜
+15	Nghiệm thu & bảo vệ	(điền)	(điền)	(điền)	⬜
+Cập nhật cột Trạng thái (⬜ chưa / 🚧 đang / ✅ xong) vào cuối mỗi tuần.
+
+6. Nhóm & tuân thủ
+Mã nhóm: (điền) · Thành viên: MSSV – vai trò
+Zero PII/PHI: (xác nhận toàn bộ dữ liệu là synthetic)
+Công cụ AI đã dùng & phạm vi: (điền)
+Dữ liệu lớn (>10MB): (link Drive/Kaggle/HuggingFace nếu có)
+Cấu trúc thư mục bài nộp
+report/ — SRS, C4 Model, Test Report, báo cáo cuối kỳ
+src/ — mã nguồn
+slides/ — slide thuyết trình
