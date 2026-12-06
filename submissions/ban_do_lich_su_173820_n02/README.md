@@ -12,16 +12,20 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 ## 1. Giới thiệu sản phẩm
 - **Bài toán / người dùng đích:** Bất kỳ ai có đam mê hay mong muốn tìm hiểu và ôn tập lịch sử
 - **Tính năng chính của MVP (3–5):**
-  1. (điền)
+1. Hiển thị bản đồ tương tác
+2. Hiển thị sự kiện trên bản đồ
+3. Đăng nhập quản trị
+4. Timeline sự kiện
+
 - **Demo:** (link video hoặc GIF) · **Ảnh chụp:** `report/screenshot-01.png`
 
 ## 2. Phạm vi MVP
 | Trạng thái | Nội dung |
 |---|---|
-| ✅ Đã làm | (điền) |
-| 🚧 Đang làm | (điền) |
-| ⬜ Chưa làm | (điền) |
-| 🚫 Ngoài phạm vi | (điền) |
+| ✅ Đã làm | 1, 2 |
+| 🚧 Đang làm | 4 |
+| ⬜ Chưa làm | 3 |
+| 🚫 Ngoài phạm vi | không |
 
 ## 3. Kiến trúc & công nghệ
 (điền sơ đồ C4 Context/Container — ảnh hoặc Mermaid)
@@ -52,18 +56,27 @@ npm install
 # 3. Khởi động (server tự kết nối SQLite, tạo bảng + tài khoản admin + dữ liệu mẫu nếu DB trống)
 	npm start
 ```
+Khi chạy đúng, terminal sẽ in ra `Da ket noi SQLite database "..."` và `Server listening on port 3000`.
+
+Truy cập:
+- **Bản đồ công khai:** http://localhost:3000/
+- **Quản trị:** http://localhost:3000/admin
+
 
 **Dữ liệu/tài khoản mẫu (synthetic):** admin, password: admin123
 
 **Kịch bản sử dụng (≥ 3):**
-1. (điền) bước 1 → bước 2 → kết quả mong đợi
-2. (điền)
-3. (điền)
+1. Người dùng mở trang bản đồ. -> Hệ thống tải bản đồ nền và dữ liệu sự kiện mặc định.
+
+2. Người dùng chọn một sự kiện từ bản đồ hoặc danh sách. -> Hệ thống nhận mã sự kiện và truy vấn thông tin chi tiết.
+
+3. Quản trị viên đăng nhập vào hệ thống. -> Hệ thống xác thực tài khoản và quyền quản trị.
+
 
 ## 5. Hướng phát triển Tuần 11–15
 | Tuần | Mục tiêu | Đầu việc chính | Phụ trách (MSSV) | Tiêu chí hoàn thành | Trạng thái |
 |:---:|---|---|---|---|:---:|
-| 11 (từ 18/11) | Chốt MVP & CI | (điền) | (điền) | (điền) | ⬜ |
+| 11 (từ 18/11) | Chốt MVP & CI | hoàn thành README.md | 202414071 | Xong | ✅ |
 | 12 | Kiểm thử & tích hợp | (điền) | (điền) | (điền) | ⬜ |
 | 13 | Bảo mật, hiệu năng & AI | (điền) | (điền) | (điền) | ⬜ |
 | 14 | Review chéo & code freeze | (điền) | (điền) | (điền) | ⬜ |
