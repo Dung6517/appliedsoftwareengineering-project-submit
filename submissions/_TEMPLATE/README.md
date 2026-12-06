@@ -32,6 +32,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 ## 4. Cài đặt & cách sử dụng
 **Yêu cầu môi trường:** Node.js, SQLite bản mới nhất
 
+#### LƯU Ý: HÃY CHỌN ĐÚNG LỆNH CHO HỆ ĐIỀU HÀNH ĐANG CHẠY TRÊN MÁY TÍNH CỦA BẠN, DÒNG CÒN LẠI THÌ XÓA (NHƯ MÁY BẠN CHẠY WINDOWS THÌ XÓA DÒNG "LINUX VÀ MACOS")
 ```bash
 # 0. Cài dependency (NHỚ NHẬP TRONG NODE.JS CHỨ ĐỪNG MỞ TRONG SQLLITE FOR GOD SAKE)
 npm install
