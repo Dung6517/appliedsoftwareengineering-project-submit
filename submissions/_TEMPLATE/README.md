@@ -1,6 +1,6 @@
-# Bản đồ sự kiện lịch sử Việt Nam — ban_do_lich_su_n02
+# <Tên sản phẩm> — <case_study_slug>_<ma_nhom>
 
-Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo thời gian thực 
+> (điền) Một câu mô tả sản phẩm giải quyết vấn đề gì cho ai.
 
 <!--
   Quy định: xem trang "Nộp Bài Đồ Án" (https://fossbk-spec.github.io/ktpmud-book/nop_bai).
@@ -10,7 +10,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 -->
 
 ## 1. Giới thiệu sản phẩm
-- **Bài toán / người dùng đích:** Bất kỳ ai có đam mê hay mong muốn tìm hiểu và ôn tập lịch sử
+- **Bài toán / người dùng đích:** (điền)
 - **Tính năng chính của MVP (3–5):**
   1. (điền)
 - **Demo:** (link video hoặc GIF) · **Ảnh chụp:** `report/screenshot-01.png`
@@ -26,34 +26,17 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 ## 3. Kiến trúc & công nghệ
 (điền sơ đồ C4 Context/Container — ảnh hoặc Mermaid)
 
-- Ngôn ngữ/framework + phiên bản: HTML, node.js, SQLite 3.0
+- Ngôn ngữ/framework + phiên bản: (điền)
 - Cấu trúc thư mục `src/`: (điền)
 
 ## 4. Cài đặt & cách sử dụng
-**Yêu cầu môi trường:** Node.js, SQLite bản mới nhất
+**Yêu cầu môi trường:** (điền)
 
-#### LƯU Ý: HÃY CHỌN ĐÚNG LỆNH CHO HỆ ĐIỀU HÀNH ĐANG CHẠY TRÊN MÁY TÍNH CỦA BẠN, DÒNG CÒN LẠI THÌ XÓA (NHƯ MÁY BẠN CHẠY WINDOWS THÌ XÓA DÒNG "LINUX VÀ MACOS")
 ```bash
-# 0. Cài dependency (NHỚ NHẬP TRONG NODE.JS CHỨ ĐỪNG MỞ TRONG SQLLITE FOR GOD SAKE)
-npm install
-
-# 1. Trỏ đến thư mục chứa dữ liệu (CỰC KỲ QUAN TRỌNG NẾU MUỐN PHẦN MỀM CHẠY ĐƯỢC, ĐỪNG HỎI TẠI SAO CHƯA CHỊU CHẠY NẾU CHƯA LÀM BƯỚC NÀY)
-	#1.1. Windows
-	cd <đường dẫn thư mục chứa dữ liệu, nhanh nhất là đến thư mục chứa dữ liệu thì chọn thư mục đó rồi chọn "Copy as path">
-	#1.2. Linux và macOS/OS X
-	cd <đường dẫn thư mục chứa dữ liệu>
-
-# 2. Tạo file cấu hình từ mẫu (nếu chưa có .env)
-	#2.1. Windows (cmd): 
-	copy .env.example .env
-	#2.2. Linux và macOS/OS X
-	cp .env.example .env 
-	
-# 3. Khởi động (server tự kết nối SQLite, tạo bảng + tài khoản admin + dữ liệu mẫu nếu DB trống)
-	npm start
+# các lệnh copy-paste được: cài đặt, chạy, chạy test
 ```
 
-**Dữ liệu/tài khoản mẫu (synthetic):** admin, password: admin123
+**Dữ liệu/tài khoản mẫu (synthetic):** (điền)
 
 **Kịch bản sử dụng (≥ 3):**
 1. (điền) bước 1 → bước 2 → kết quả mong đợi
@@ -78,6 +61,6 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
 - Dữ liệu lớn (>10MB): (link Drive/Kaggle/HuggingFace nếu có)
 
 ## Cấu trúc thư mục bài nộp
-- `report/report.docx` — SRS, C4 Model, Test Report, báo cáo cuối kỳ
+- `report/` — SRS, C4 Model, Test Report, báo cáo cuối kỳ
 - `src/` — mã nguồn
-- `slides/presentation.pptx` — slide thuyết trình
+- `slides/` — slide thuyết trình
