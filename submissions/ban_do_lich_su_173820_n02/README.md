@@ -38,7 +38,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 
 #### LƯU Ý: HÃY CHỌN ĐÚNG LỆNH CHO HỆ ĐIỀU HÀNH ĐANG CHẠY TRÊN MÁY TÍNH CỦA BẠN, DÒNG CÒN LẠI THÌ XÓA (NHƯ MÁY BẠN CHẠY WINDOWS THÌ XÓA DÒNG "LINUX VÀ MACOS")
 ```bash
-# 0. Cài dependency (NHỚ NHẬP TRONG NODE.JS CHỨ ĐỪNG MỞ TRONG SQLLITE FOR GOD SAKE)
+# 0. Cài dependency (NHỚ NHẬP TRONG TERMINAL/COMMAND PROMPT/POWERSHELL CHỨ ĐỪNG MỞ TRONG SQLLITE HAY NODE.JS FOR GOD SAKE)
 npm install
 
 # 1. Trỏ đến thư mục chứa dữ liệu (CỰC KỲ QUAN TRỌNG NẾU MUỐN PHẦN MỀM CHẠY ĐƯỢC, ĐỪNG HỎI TẠI SAO CHƯA CHỊU CHẠY NẾU CHƯA LÀM BƯỚC NÀY)
