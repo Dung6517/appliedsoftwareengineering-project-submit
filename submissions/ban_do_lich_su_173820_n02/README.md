@@ -79,7 +79,7 @@ Truy cập:
 Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cuối mỗi tuần.
 
 ## 6. Nhóm & tuân thủ
-- Mã nhóm: 173820-n02 · Thành viên: `202414071 – kiểm thử', '202414237 - back-end`
+- Mã nhóm: 173820-n02 · Thành viên: `202414071 – kiểm thử`, `202414237 - back-end`
 - Zero PII/PHI: Xác nhận
 - Công cụ AI đã dùng & phạm vi: Antigravity (dùng để đưa web online), Claude (minh họa bằng hình ảnh và "giải ngố" nhiều thuật ngữ)
 - Dữ liệu lớn (>10MB): (link Drive/Kaggle/HuggingFace nếu có)
