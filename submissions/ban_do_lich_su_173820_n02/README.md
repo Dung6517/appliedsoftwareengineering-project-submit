@@ -2,30 +2,23 @@
 
 Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo thời gian thực 
 
-<!--
-  Quy định: xem trang "Nộp Bài Đồ Án" (https://fossbk-spec.github.io/ktpmud-book/nop_bai).
-  Giữ nguyên 6 tiêu đề mục bên dưới (CI kiểm tra). Xóa mọi dòng "(điền ...)" và
-  chú thích HTML này trước khi nộp. Người lạ phải chạy được MVP trong ≤ 15 phút.
-  Không ghi họ tên đầy đủ, khóa API, dữ liệu thật.
--->
-
 ## 1. Giới thiệu sản phẩm
 - **Bài toán / người dùng đích:** Bất kỳ ai có đam mê hay mong muốn tìm hiểu và ôn tập lịch sử
 - **Tính năng chính của MVP (3–5):**
-1. Hiển thị bản đồ tương tác
-2. Hiển thị sự kiện trên bản đồ
-3. Đăng nhập quản trị
-4. Timeline sự kiện
-
+1. Bản đồ tương tác
+2. Tra cứu & lọc
+3. Chi tiết sự kiện
+4. Quiz lịch sử
+5. Góp ý
 - **Demo:** (link video hoặc GIF) · **Ảnh chụp:** <img width="945" height="453" alt="image" src="https://github.com/user-attachments/assets/a875d61c-aeae-4798-95d7-57267d1cfbf2" />
 
 
 ## 2. Phạm vi MVP
 | Trạng thái | Nội dung |
 |---|---|
-| ✅ Đã làm | 1, 2 |
-| 🚧 Đang làm | 4 |
-| ⬜ Chưa làm | 3 |
+| ✅ Đã làm | 1, 2, 3, 4, 5 |
+| 🚧 Đang làm | không |
+| ⬜ Chưa làm | không |
 | 🚫 Ngoài phạm vi | không |
 
 ## 3. Kiến trúc & công nghệ
@@ -80,15 +73,15 @@ Truy cập:
 | 11 (từ 18/11) | Chốt MVP & CI | hoàn thành README.md | 202414071 | Xong | ✅ |
 | 12 | Kiểm thử & tích hợp | (điền) | (điền) | (điền) | ⬜ |
 | 13 | Bảo mật, hiệu năng & AI | (điền) | (điền) | (điền) | ⬜ |
-| 14 | Review chéo & code freeze | (điền) | (điền) | (điền) | ⬜ |
-| 15 | Nghiệm thu & bảo vệ | (điền) | (điền) | (điền) | ⬜ |
+| 14 | Review chéo & code freeze | Nhóm 11 | 202414237, 202414071 | Xong | ✅ |
+| 15 | Nghiệm thu & bảo vệ | Bảo vệ đề tài | 202414237, 202414071 | Xong | ✅ |
 
 Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cuối mỗi tuần.
 
 ## 6. Nhóm & tuân thủ
-- Mã nhóm: (điền) · Thành viên: `MSSV – vai trò`
-- Zero PII/PHI: (xác nhận toàn bộ dữ liệu là synthetic)
-- Công cụ AI đã dùng & phạm vi: (điền)
+- Mã nhóm: 173820-n02 · Thành viên: `202414071 – kiểm thử', '202414237 - back-end`
+- Zero PII/PHI: Xác nhận
+- Công cụ AI đã dùng & phạm vi: Antigravity (dùng để đưa web online), Claude (minh họa bằng hình ảnh và "giải ngố" nhiều thuật ngữ)
 - Dữ liệu lớn (>10MB): (link Drive/Kaggle/HuggingFace nếu có)
 
 ## Cấu trúc thư mục bài nộp
