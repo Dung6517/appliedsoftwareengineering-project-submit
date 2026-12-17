@@ -28,7 +28,8 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 | 🚫 Ngoài phạm vi | không |
 
 ## 3. Kiến trúc & công nghệ
-(điền sơ đồ C4 Context/Container — ảnh hoặc Mermaid)
+![Uploading image.png…]()
+
 
 - Ngôn ngữ/framework + phiên bản: HTML, node.js, SQLite 3.0
 - Cấu trúc thư mục `src/`: (điền)
