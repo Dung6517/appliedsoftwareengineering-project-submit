@@ -28,8 +28,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 | 🚫 Ngoài phạm vi | không |
 
 ## 3. Kiến trúc & công nghệ
-![Uploading image.png…]()
-
+<img width="2400" height="1340" alt="image" src="https://github.com/user-attachments/assets/102db57c-bce3-4020-9f3c-5a0c4442c64d" />
 
 - Ngôn ngữ/framework + phiên bản: HTML, node.js, SQLite 3.0
 - Cấu trúc thư mục `src/`: (điền)
