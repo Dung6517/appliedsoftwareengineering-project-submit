@@ -17,7 +17,8 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 3. Đăng nhập quản trị
 4. Timeline sự kiện
 
-- **Demo:** (link video hoặc GIF) · **Ảnh chụp:** `report/screenshot-01.png`
+- **Demo:** (link video hoặc GIF) · **Ảnh chụp:** <img width="945" height="453" alt="image" src="https://github.com/user-attachments/assets/a875d61c-aeae-4798-95d7-57267d1cfbf2" />
+
 
 ## 2. Phạm vi MVP
 | Trạng thái | Nội dung |
