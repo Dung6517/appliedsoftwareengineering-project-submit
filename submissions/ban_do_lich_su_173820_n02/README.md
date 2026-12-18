@@ -99,6 +99,6 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
 - Dữ liệu lớn (>10MB): https://drive.google.com/drive/folders/1BUyKWjNQMEO_dyQMPAZv7PFPwljeHsNE?usp=sharing
 
 ## Cấu trúc thư mục bài nộp
-- `report/report.docx` — SRS, C4 Model, Test Report, báo cáo cuối kỳ
+- `report/` — SRS, C4 Model, Test Report, báo cáo cuối kỳ
 - `src/` — mã nguồn
-- `slides/presentation.pptx` — slide thuyết trình
+- `slides/` — slide thuyết trình
