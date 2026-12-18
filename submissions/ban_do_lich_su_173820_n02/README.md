@@ -25,8 +25,20 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 <img width="2400" height="1340" alt="image" src="https://github.com/user-attachments/assets/102db57c-bce3-4020-9f3c-5a0c4442c64d" />
 
 - Ngôn ngữ/framework + phiên bản: HTML, node.js, SQLite 3.0
-- Cấu trúc thư mục `src/`: (điền)
-
+- Cấu trúc thư mục `src/`:
+├── config/database.js      # Kết nối SQLite (helpers + transaction)
+├── database/               # File cơ sở dữ liệu SQLite (history_map.sqlite)
+├── models/                 # Truy vấn DB + schema + seed
+├── controllers/            # Xử lý logic API
+├── routes/index.js         # Gom tất cả API routes
+├── middleware/             # Auth JWT, validate, upload
+├── public/
+│   ├── index.html          # Bản đồ công khai
+│   ├── admin.html          # Quản trị
+│   ├── data/               # GeoJSON lãnh thổ đã style
+│   └── js/api.js           # Helper dùng chung frontend
+├── map/                    # Dữ liệu bản đồ gốc (GeoJSON / QGIS)
+└── server.js               # Entry point
 ## 4. Cài đặt & cách sử dụng
 **Yêu cầu môi trường:** Node.js, SQLite bản mới nhất
 
