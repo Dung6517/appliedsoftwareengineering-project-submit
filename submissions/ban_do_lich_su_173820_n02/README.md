@@ -26,6 +26,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 
 - Ngôn ngữ/framework + phiên bản: HTML, node.js, SQLite 3.0
 - Cấu trúc thư mục `src/`:
+```
 ├── config/database.js      # Kết nối SQLite (helpers + transaction)
 ├── database/               # File cơ sở dữ liệu SQLite (history_map.sqlite)
 ├── models/                 # Truy vấn DB + schema + seed
@@ -39,6 +40,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 │   └── js/api.js           # Helper dùng chung frontend
 ├── map/                    # Dữ liệu bản đồ gốc (GeoJSON / QGIS)
 └── server.js               # Entry point
+```
 ## 4. Cài đặt & cách sử dụng
 **Yêu cầu môi trường:** Node.js, SQLite bản mới nhất
 
