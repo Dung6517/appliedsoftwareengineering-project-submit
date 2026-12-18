@@ -10,7 +10,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 3. Chi tiết sự kiện
 4. Quiz lịch sử
 5. Góp ý
-- **Demo:** (link video hoặc GIF) · **Ảnh chụp:** <img width="945" height="453" alt="image" src="https://github.com/user-attachments/assets/a875d61c-aeae-4798-95d7-57267d1cfbf2" />
+- **Demo:** https://drive.google.com/drive/folders/1BUyKWjNQMEO_dyQMPAZv7PFPwljeHsNE?usp=sharing · **Ảnh chụp:** <img width="945" height="453" alt="image" src="https://github.com/user-attachments/assets/a875d61c-aeae-4798-95d7-57267d1cfbf2" />
 
 
 ## 2. Phạm vi MVP
@@ -49,7 +49,7 @@ Trang web nhằm tái hiện các vị trí và sự kiện lịch sử theo th�
 # 0. Cài dependency (NHỚ NHẬP TRONG TERMINAL/COMMAND PROMPT/POWERSHELL CHỨ ĐỪNG MỞ TRONG SQLLITE HAY NODE.JS FOR GOD SAKE)
 npm install
 
-# 1. Trỏ đến thư mục chứa dữ liệu (CỰC KỲ QUAN TRỌNG NẾU MUỐN PHẦN MỀM CHẠY ĐƯỢC, ĐỪNG HỎI TẠI SAO CHƯA CHỊU CHẠY NẾU CHƯA LÀM BƯỚC NÀY)
+# 1. Trỏ đến thư mục chứa dữ liệu (CỰC KỲ QUAN TRỌNG ĐỂ PHẦN MỀM CHẠY ĐƯỢC, ĐỪNG HỎI TẠI SAO CHƯA CHỊU CHẠY NẾU CHƯA LÀM BƯỚC NÀY)
 	#1.1. Windows
 	cd <đường dẫn thư mục chứa dữ liệu, nhanh nhất là đến thư mục chứa dữ liệu thì chọn thư mục đó rồi chọn "Copy as path">
 	#1.2. Linux và macOS/OS X
@@ -85,8 +85,8 @@ Truy cập:
 | Tuần | Mục tiêu | Đầu việc chính | Phụ trách (MSSV) | Tiêu chí hoàn thành | Trạng thái |
 |:---:|---|---|---|---|:---:|
 | 11 (từ 18/11) | Chốt MVP & CI | hoàn thành README.md | 202414071 | Xong | ✅ |
-| 12 | Kiểm thử & tích hợp | (điền) | (điền) | (điền) | ⬜ |
-| 13 | Bảo mật, hiệu năng & AI | (điền) | (điền) | (điền) | ⬜ |
+| 12 | Kiểm thử & tích hợp | Trang web | 202414237 | Trang web hoạt động | ✅ |
+| 13 | Bảo mật, hiệu năng & AI | Bảo mật, hiệu năng & AI | 202414237, 202414071 | Xong | ✅ |
 | 14 | Review chéo & code freeze | Nhóm 11 | 202414237, 202414071 | Xong | ✅ |
 | 15 | Nghiệm thu & bảo vệ | Bảo vệ đề tài | 202414237, 202414071 | Xong | ✅ |
 
@@ -96,7 +96,7 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
 - Mã nhóm: 173820-n02 · Thành viên: `202414071 – kiểm thử`, `202414237 - back-end`
 - Zero PII/PHI: Xác nhận
 - Công cụ AI đã dùng & phạm vi: Antigravity (dùng để đưa web online), Claude (minh họa bằng hình ảnh và "giải ngố" nhiều thuật ngữ)
-- Dữ liệu lớn (>10MB): (link Drive/Kaggle/HuggingFace nếu có)
+- Dữ liệu lớn (>10MB): https://drive.google.com/drive/folders/1BUyKWjNQMEO_dyQMPAZv7PFPwljeHsNE?usp=sharing
 
 ## Cấu trúc thư mục bài nộp
 - `report/report.docx` — SRS, C4 Model, Test Report, báo cáo cuối kỳ
